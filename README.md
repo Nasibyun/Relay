@@ -1,5 +1,9 @@
 # Relay • Packet routing lab
 
+**[🚀 Live Demo — relayconnects.vercel.app](https://relayconnects.vercel.app/)**
+
+[GitHub Repository](https://github.com/Nasibyun/Relay)
+
 **What happens when the shortest path is also the most congested?** Cut a link, overload a transmitter, or replay the same packet stream through two routing policies. Relay constructs a simulated network from two locations anywhere on Earth. It opens on a live Panipat → Tokyo simulation. Drag the globe, watch packets cross Asia, then rewind a failure and try a different decision.
 
 The browser runs the entire simulation. No network probes, logins, API credentials, remote fonts or database. City positions provide geographic context. Link costs and traffic are synthetic inputs. Every counter comes from simulated events.
