@@ -1,0 +1,40 @@
+{
+  "name": "relay",
+  "version": "2.0.0",
+  "description": "Deterministic packet routing simulator with link faults and paired congestion experiments",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "benchmark": "node tests/benchmark.mjs",
+    "offline": "npm run build && vite build --mode portable && node scripts/portable.mjs",
+    "geodata": "node scripts/geodata.mjs && node scripts/atlas.mjs && node scripts/default.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "d3-geo": "3.1.2",
+    "geographiclib-geodesic": "2.2.0",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/d3-geo": "3.1.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/topojson-client": "3.1.5",
+    "all-the-cities": "3.1.0",
+    "cities.json": "1.1.67",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
+  },
+  "private": true
+}

@@ -1,0 +1,9 @@
+src/map.json
+dist
+offline
+package-lock.json
+src/places.txt
+src/india.json
+src/outline.json
+src/orbit.json
+portable

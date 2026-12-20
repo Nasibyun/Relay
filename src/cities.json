@@ -1,0 +1,137 @@
+[
+  {
+    "id": "SEA",
+    "name": "Seattle",
+    "xy": [149, 45],
+    "lon": -122,
+    "lat": 47.6,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "SFO",
+    "name": "San Francisco",
+    "xy": [101, 215],
+    "lon": -122,
+    "lat": 37.7,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "LAX",
+    "name": "Los Angeles",
+    "xy": [140, 293],
+    "lon": -118,
+    "lat": 34,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "SLC",
+    "name": "Salt Lake City",
+    "xy": [246, 191],
+    "lon": -112,
+    "lat": 40.8,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "PHX",
+    "name": "Phoenix",
+    "xy": [224, 321],
+    "lon": -112,
+    "lat": 33.4,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "DEN",
+    "name": "Denver",
+    "xy": [337, 223],
+    "lon": -105,
+    "lat": 39.7,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "DFW",
+    "name": "Dallas",
+    "xy": [443, 352],
+    "lon": -97,
+    "lat": 32.8,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "MSP",
+    "name": "Minneapolis",
+    "xy": [496, 133],
+    "lon": -93,
+    "lat": 45,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "MCI",
+    "name": "Kansas City",
+    "xy": [477, 241],
+    "lon": -94.6,
+    "lat": 39,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "ORD",
+    "name": "Chicago",
+    "xy": [568, 184],
+    "lon": -87.6,
+    "lat": 41.9,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "ATL",
+    "name": "Atlanta",
+    "xy": [633, 325],
+    "lon": -84,
+    "lat": 33.7,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "MIA",
+    "name": "Miami",
+    "xy": [715, 454],
+    "lon": -80,
+    "lat": 25.8,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "IAD",
+    "name": "Washington",
+    "xy": [716, 215],
+    "lon": -77,
+    "lat": 39,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "NYC",
+    "name": "New York",
+    "xy": [749, 177],
+    "lon": -74,
+    "lat": 40.7,
+    "region": "",
+    "country": "United States"
+  },
+  {
+    "id": "BOS",
+    "name": "Boston",
+    "xy": [780, 138],
+    "lon": -71,
+    "lat": 42.4,
+    "region": "",
+    "country": "United States"
+  }
+]
